@@ -1,0 +1,2 @@
+# my_inventory_privacy_policy
+my在庫アプリのプライバシーポリシー
